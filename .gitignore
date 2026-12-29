@@ -1,0 +1,25 @@
+node_modules/
+.npm-cache/
+dist/
+.env*
+.obrit/
+*.db*
+*.sqlite*
+*.log
+.runtime/
+
+*.dpapi
+*apiKey*.csv
+*.zip
+*.tap.local
+# Local career notes and packaging manifests
+docs/interview/
+docs/interview-*.md
+docs/resume-draft.md
+docs/final-delivery.md
+docs/goal-handoff.md
+docs/source-files.txt
+examples/interview.mjs
+*.pem
+*.key
+__pycache__/

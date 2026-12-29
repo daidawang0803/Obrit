@@ -1,0 +1,31 @@
+{
+  "name": "obrit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "check": "npm test && node dist/memory-eval.js && node dist/reminder-eval.js && node dist/holdout.js && node dist/context-eval.js && node dist/recovery.js",
+    "preview": "npm run build && node dist/server.js --demo",
+    "test:restart": "npm run build && node examples/service-check.mjs",
+    "test:mcp": "npm run build && node -e \"process.env.OBRIT_MCP_TEST='1';import('./dist/mcp-test.js')\"",
+    "test": "npm run build && node --test dist/test.js",
+    "start": "node dist/cli.js",
+    "demo": "npm run build && node dist/cli.js demo",
+    "ui": "npm run build && node dist/server.js",
+    "eval:context": "npm run build && node dist/context-eval.js",
+    "eval:memory": "npm run build && node dist/memory-eval.js",
+    "eval:reminders": "npm run build && node dist/reminder-eval.js"
+  },
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "1.10.0",
+    "@earendil-works/pi-ai": "1.10.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}
